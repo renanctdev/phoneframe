@@ -15,7 +15,11 @@ O PhoneFrame abre qualquer página web em uma janela com o formato do aparelho q
 
 ## Demonstração
 
-[Assista ao vídeo de demonstração (1:33)](./video/phoneframe-demonstracao.mp4): escolhendo o aparelho, gravando, editando e o resultado exportado.
+
+
+https://github.com/user-attachments/assets/5d9a56a4-bcc5-4885-8728-ced8689f87ed
+
+
 
 ## Início rápido
 
