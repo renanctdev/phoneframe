@@ -13,6 +13,10 @@ PhoneFrame opens any web page in a window shaped like the device you pick: bezel
 
 > Status: early release (`0.1.0`), Windows only.
 
+## Demo
+
+[Watch the demo video (1:33)](./video/phoneframe-demonstracao.mp4): picking a device, recording, editing and the exported result.
+
 ## Quick start
 
 Requirements: Windows 10/11 (x64), [Node.js](https://nodejs.org/) and npm.

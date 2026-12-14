@@ -13,6 +13,10 @@ O PhoneFrame abre qualquer página web em uma janela com o formato do aparelho q
 
 > Status: versão inicial (`0.1.0`), somente Windows.
 
+## Demonstração
+
+[Assista ao vídeo de demonstração (1:33)](./video/phoneframe-demonstracao.mp4): escolhendo o aparelho, gravando, editando e o resultado exportado.
+
 ## Início rápido
 
 Requisitos: Windows 10/11 (x64), [Node.js](https://nodejs.org/) e npm.
