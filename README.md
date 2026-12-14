@@ -15,7 +15,11 @@ PhoneFrame opens any web page in a window shaped like the device you pick: bezel
 
 ## Demo
 
-[Watch the demo video (1:33)](./video/phoneframe-demonstracao.mp4): picking a device, recording, editing and the exported result.
+
+
+https://github.com/user-attachments/assets/fdc8c81a-14b9-4e1d-b2fa-d96d0a52b6bf
+
+
 
 ## Quick start
 
